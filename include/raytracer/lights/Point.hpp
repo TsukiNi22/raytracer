@@ -1,6 +1,6 @@
 /**************************************************************\
 Edition:
-##  @date 25/04/2026 by @author Tsukini
+##  @date 27/04/2026 by @author Tsukini
 
 File Name:
 ##  @file Point.hpp
@@ -10,8 +10,8 @@ File Description:
 ##  for me, life is all about functions...
 \**************************************************************/
 
-#ifndef AMBIENT_H
-    #define AMBIENT_H
+#ifndef POINT_H
+    #define POINT_H
 
     //----------------------------------------------------------------//
     /* INCLUDE */
@@ -44,4 +44,4 @@ class Point: public raytracer::ALight {
 };
 
 } // namespace end
-#endif /* AMBIENT_H */
+#endif /* POINT_H */
