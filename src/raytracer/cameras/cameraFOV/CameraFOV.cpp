@@ -67,8 +67,7 @@ void raytracer::CameraFOV::init(void)
 }
 
 void raytracer::CameraFOV::reset(void)
-{
-    
+{   
     utils::vector::OVector2<int> resolution = this->getResolution();
     raytracer::CFrame cframe = this->getCFrame();
     raytracer::Coord position = cframe.position;
