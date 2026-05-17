@@ -1,6 +1,6 @@
 /**************************************************************\
 Edition:
-##  @date 16/05/2026 by @author Tsukini
+##  @date 17/05/2026 by @author Tsukini
 
 File Name:
 ##  @file Default.hpp
@@ -29,9 +29,6 @@ namespace raytracer { // namespace start
 
 class Default: public raytracer::AMaterial {
     public:
-        // ---------- Pre-Function -------- //
-        void parse(const libconfig::Setting& node);
-
         // ------------ Operator ---------- //
         Default& operator=(const Default& object) = delete;
         Default& operator=(Default&& object) = delete;
